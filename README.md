@@ -31,7 +31,7 @@ A new island chain far up in the north of the Aestrin waters, at **42 N 5 E**: t
 - **Simple Tides**, **Climate**, **Better Storms** and **Economy Overhaul** are followed when they are there.
 - **New Beginnings** - a new game can start at Tamarack.
 - **Player Model** - needed to wear the hats and coats.
-- **Scrambled Seas** - works; the Dalkey Islands stay at 42 N 5 E while the rest of the world is scrambled. New in this version: a save holding mission cargo to or from Tamarack loads with Scrambled Seas. That fix is new, so until players have confirmed it, deliver or abandon Tamarack cargo before you save and quit.
+- **Scrambled Seas** - works; the Dalkey Islands stay at 42 N 5 E while the rest of the world is scrambled. New in 0.23.14: a save holding mission cargo to or from Tamarack loads with Scrambled Seas. That fix is new, so until players have confirmed it, deliver or abandon Tamarack cargo before you save and quit.
 
 ## Good to know
 - **A save made with this mod needs this mod.** A save that holds Tamarack's things or its cargo will not load without it. Keep a copy of your save before you remove the mod.
