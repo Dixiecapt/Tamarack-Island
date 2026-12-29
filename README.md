@@ -30,6 +30,7 @@ A new island chain far up in the north of the Aestrin waters, at **42 N 5 E**: t
 - **Vittles** - beef, a skillet, a bowl, cabbage, limes, peas and sea biscuit in the store (some also with Merchant Landholdings).
 - **Simple Tides**, **Climate**, **Better Storms** and **Economy Overhaul** are followed when they are there.
 - **New Beginnings** - a new game can start at Tamarack.
+- **Virtual Crew** - the men for hire wait on the trade office floor, and the people about the port walk the camp yard. With **Player Model** too they wear plain period seamen's clothes, some with a tricorne or a wool cap. Two switches in F1 (Virtual Crew at Tamarack). Tested with Virtual Crew 0.4.3.
 - **Player Model** - needed to wear the hats and coats.
 - **Scrambled Seas** - works; the Dalkey Islands stay at 42 N 5 E while the rest of the world is scrambled. New in 0.23.14: a save holding mission cargo to or from Tamarack loads with Scrambled Seas. That fix is new, so until players have confirmed it, deliver or abandon Tamarack cargo before you save and quit.
 
